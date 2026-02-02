@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/10/11 14:55:31.000.689,=C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/10/14 19:48:21.000.005,=C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/12/28 21:39:32.000.033,=C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/29 22:48:48.000.570,=C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/29 22:56:18.000.987,C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Consulta.dfm</Transaction>
+    <Transaction>2026/01/29 22:56:18.000.987,C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Consulta.pas</Transaction>
+    <Transaction>2026/01/29 22:56:31.000.974,C:\Users\RODOL\OneDrive\Documentos\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\ConsultaPais.dproj</Transaction>
+    <Transaction>2026/02/01 18:40:27.000.153,=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Unit1.pas</Transaction>
+    <Transaction>2026/02/01 18:40:53.000.965,C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Unit1.pas=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Model.Pais.pas</Transaction>
+    <Transaction>2026/02/01 18:41:29.000.665,=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Unit1.pas</Transaction>
+    <Transaction>2026/02/01 18:46:30.000.529,C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Unit1.pas=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Service\Service.Api.Pais.pas</Transaction>
+    <Transaction>2026/02/01 18:50:33.000.273,C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Consulta.dfm=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\View\Consulta.dfm</Transaction>
+    <Transaction>2026/02/01 18:50:33.000.273,C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\Consulta.pas=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\View\Consulta.pas</Transaction>
+    <Transaction>2026/02/01 19:31:27.000.614,C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\ConsultaPais.dproj=C:\Users\RODOL\OneDrive\Área de Trabalho\Curso Delphi\Consulta Pais\ConsultaPais.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
